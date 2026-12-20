@@ -2,3 +2,4 @@ pandas
 pytest
 sqlalchemy
 psycopg2-binary
+maptolib
